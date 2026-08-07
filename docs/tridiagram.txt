@@ -1,0 +1,21 @@
+peminjaman-alat-rpl
+│
+├── assets
+│   ├── css
+│   ├── js
+│   └── images
+│
+├── database
+│   └── peminjamanalatrpl.sql
+│
+├── docs
+│   └── dokumentasi.pdf
+│
+├── pages
+│   ├── admin
+│   ├── peminjam
+│   └── landing
+│
+├── uploads
+│
+└── README.md
